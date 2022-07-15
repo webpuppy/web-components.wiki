@@ -1,7 +1,7 @@
 # Webpuppy App Component Library
 
 ## Current List `v0.0.12`
-- `wp-btn`
+- [`wp-btn`](https://github.com/webpuppy/web-components/wiki/Button)
 - `wp-img`
 - `wp-nav`
 - `wp-txt`
