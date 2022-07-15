@@ -11,6 +11,6 @@
 - `wp-link`
 - `wp-hdr`
 - `wp-ftr`
-- `wp-card`
+- [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
 - `wp-grid`
 - [`wp-flex`](https://github.com/webpuppy/web-components/wiki/Flex-Container)
