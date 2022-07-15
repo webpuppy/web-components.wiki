@@ -5,6 +5,7 @@
 - [`wp-img`](https://github.com/webpuppy/web-components/wiki/Image)
 - [`wp-nav`](https://github.com/webpuppy/web-components/wiki/Navbar)
 - [`wp-sidebar`](https://github.com/webpuppy/web-components/wiki/Sidebar)
+- [`wp-sidebar-item`](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
 - `wp-txt`
 - `wp-tag`
 - `wp-link`
