@@ -18,3 +18,5 @@
 - `burger` | HTMLElement for the burger which appears below certain viewport
 
 - `nav_items` | HTMLElement[] containing the slotted children
+
+**This Element has Variadic Slotting**
