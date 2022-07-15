@@ -3,7 +3,7 @@
 ## Current List `v0.0.12`
 - [`wp-btn`](https://github.com/webpuppy/web-components/wiki/Button)
 - [`wp-img`](https://github.com/webpuppy/web-components/wiki/Image)
-- `wp-nav`
+- [`wp-nav`](https://github.com/webpuppy/web-components/wiki/Navbar)
 - `wp-txt`
 - `wp-tag`
 - `wp-link`
