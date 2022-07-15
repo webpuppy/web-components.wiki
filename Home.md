@@ -9,7 +9,7 @@
 - [`wp-txt`](https://github.com/webpuppy/web-components/wiki/Text-Content)
 - `wp-tag`
 - [`wp-link`](https://github.com/webpuppy/web-components/wiki/Link)
-- `wp-hdr`
+- [`wp-hdr`](https://github.com/webpuppy/web-components/wiki/Heading-Element)
 - `wp-ftr`
 - [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
 - `wp-grid`
