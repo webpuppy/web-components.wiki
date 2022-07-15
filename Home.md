@@ -13,4 +13,4 @@
 - `wp-ftr`
 - `wp-card`
 - `wp-grid`
-- `wp-flex`
+- [`wp-flex`](https://github.com/webpuppy/web-components/wiki/Flex-Container)
