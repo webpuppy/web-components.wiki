@@ -8,7 +8,7 @@
 - [`wp-sidebar-item`](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
 - `wp-txt`
 - `wp-tag`
-- `wp-link`
+- [`wp-link`](https://github.com/webpuppy/web-components/wiki/Link)
 - `wp-hdr`
 - `wp-ftr`
 - [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
