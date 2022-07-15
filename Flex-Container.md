@@ -6,4 +6,4 @@
 
 - `justify_center` | boolean to justify content `center` within the host flexbox
 
-**This Element has variadic slotting
+**This Element has variadic slotting**
