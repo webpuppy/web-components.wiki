@@ -6,7 +6,7 @@
 - [`wp-nav`](https://github.com/webpuppy/web-components/wiki/Navbar)
 - [`wp-sidebar`](https://github.com/webpuppy/web-components/wiki/Sidebar)
 - [`wp-sidebar-item`](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
-- `wp-txt`
+- [`wp-txt`](https://github.com/webpuppy/web-components/wiki/Text-Content)
 - `wp-tag`
 - [`wp-link`](https://github.com/webpuppy/web-components/wiki/Link)
 - `wp-hdr`
