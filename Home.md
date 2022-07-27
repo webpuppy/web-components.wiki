@@ -1,6 +1,6 @@
 # Webpuppy App Component Library
 
-## Current List `v0.0.14`
+## Current List `v0.0.25`
 - [`wp-btn`](https://github.com/webpuppy/web-components/wiki/Button)
 - [`wp-img`](https://github.com/webpuppy/web-components/wiki/Image)
 - [`wp-nav`](https://github.com/webpuppy/web-components/wiki/Navbar)
@@ -12,3 +12,16 @@
 - [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
 - `wp-grid`
 - [`wp-flex`](https://github.com/webpuppy/web-components/wiki/Flex-Container)
+
+## Setting up Local Environment
+
+```
+git clone https://github.com/webpuppy/web-components
+cd web-components
+yarn
+yarn dev
+```
+
+open browser to port 3000
+
+
