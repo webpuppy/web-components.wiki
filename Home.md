@@ -1,18 +1,20 @@
 # Webpuppy App Component Library
 
-## Current List `v0.0.25`
-- [`wp-btn`](https://github.com/webpuppy/web-components/wiki/Button)
-- [`wp-img`](https://github.com/webpuppy/web-components/wiki/Image)
-- [`wp-nav`](https://github.com/webpuppy/web-components/wiki/Navbar)
-- [`wp-sidebar`](https://github.com/webpuppy/web-components/wiki/Sidebar)
-- [`wp-sidebar-item`](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
-- [`wp-tag`](https://github.com/webpuppy/web-components/wiki/Tag-Element)
-- [`wp-link`](https://github.com/webpuppy/web-components/wiki/Link)
-- `wp-ftr`
-- [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
-- `wp-grid`
-- [`wp-flex`](https://github.com/webpuppy/web-components/wiki/Flex-Container)
-- [`wp-portal`](https://github.com/webpuppy/web-components/wiki/Portal)
+## Current List `v0.0.29`
+Element | Description | Wiki
+--------|-------------|-----
+`wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
+`wp-img` | image container | [wiki](https://github.com/webpuppy/web-components/wiki/Image)
+`wp-nav` | navbar at top of page | [wiki](https://github.com/webpuppy/web-components/wiki/Navbar)
+`wp-sidebar` | sidebar for page | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
+`wp-sidebar-item` | sidebar child item | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
+`wp-tag` | tag component | [wiki](https://github.com/webpuppy/web-components/wiki/Tag-Element)
+`wp-link` | link component | [wiki](https://github.com/webpuppy/web-components/wiki/Link)
+`wp-ftr` | footer container | none yet
+`wp-card` | card component | [wiki](https://github.com/webpuppy/web-components/wiki/Card)
+`wp-grid` | grid container | none yet
+`wp-flex` | flex container | [wiki](https://github.com/webpuppy/web-components/wiki/Flex-Container)
+`wp-portal` | iframe container | [wiki](https://github.com/webpuppy/web-components/wiki/Portal)
 ## Setting up Local Environment
 
 ```
