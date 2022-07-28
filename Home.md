@@ -12,7 +12,7 @@
 - [`wp-card`](https://github.com/webpuppy/web-components/wiki/Card)
 - `wp-grid`
 - [`wp-flex`](https://github.com/webpuppy/web-components/wiki/Flex-Container)
-
+- [`wp-portal`](https://github.com/webpuppy/web-components/wiki/Portal)
 ## Setting up Local Environment
 
 ```
