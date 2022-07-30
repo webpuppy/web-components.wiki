@@ -16,7 +16,7 @@ Element | Description | Wiki
 `wp-flex` | flex container | [wiki](https://github.com/webpuppy/web-components/wiki/Flex-Container)
 `wp-portal` | iframe container | [wiki](https://github.com/webpuppy/web-components/wiki/Portal)
 `wp-modal` | modal component | none yet
-`wp-dropdown` | dropdown component | none yet
+`wp-dropdown` | dropdown component | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown)
 `wp-dropdown-item` | slottable dropdown item | none yet
 
 ## Setting up Local Environment
