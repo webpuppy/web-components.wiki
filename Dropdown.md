@@ -14,3 +14,9 @@ State | Description
 Event | Description
 ----------|------------
 `wp-dropdown-change` | fires when dropdown is changed
+
+## `wp-dropdown-item`
+
+Attribute | Description
+----------|------------
+`value` | value of the select item
