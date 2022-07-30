@@ -7,7 +7,7 @@ Element | Description | Wiki
 `wp-img` | image container | [wiki](https://github.com/webpuppy/web-components/wiki/Image)
 `wp-nav` | navbar at top of page | [wiki](https://github.com/webpuppy/web-components/wiki/Navbar)
 `wp-sidebar` | sidebar for page | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
-`wp-sidebar-item` | sidebar child item | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar-Item)
+`wp-sidebar-item` | sidebar child item | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
 `wp-tag` | tag component | [wiki](https://github.com/webpuppy/web-components/wiki/Tag-Element)
 `wp-link` | link component | [wiki](https://github.com/webpuppy/web-components/wiki/Link)
 `wp-ftr` | footer container | none yet
