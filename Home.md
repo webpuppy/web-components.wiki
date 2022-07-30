@@ -21,9 +21,9 @@ Element | Description | Wiki
 `wp-toast` | toast item | none yet
 `wp-toaster` | toast container | none yet
 `wp-carousel` | carousel container | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
-`wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel-Item)
+`wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
 `wp-editable-list` | list container for a CMS style data list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List)
-`wp-editable-list-item` | slottable child to editable-list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List-Item)
+`wp-editable-list-item` | slottable child to editable-list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List)
 
 ## Setting up Local Environment
 
