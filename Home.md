@@ -18,7 +18,8 @@ Element | Description | Wiki
 `wp-modal` | modal component | none yet
 `wp-dropdown` | dropdown component | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown)
 `wp-dropdown-item` | slottable dropdown item | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown-Item)
-
+`wp-toast` | toast item | none yet
+`wp-toaster` | toast container | none yet
 ## Setting up Local Environment
 
 ```
