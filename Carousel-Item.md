@@ -1,3 +1,0 @@
-# `wp-carousel-item`
-
-placeholder
