@@ -1,6 +1,6 @@
 # Webpuppy App Component Library
 
-## Current List `v0.0.30`
+## Current List `v0.0.31`
 Element | Description | Wiki
 --------|-------------|-----
 `wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
@@ -20,6 +20,11 @@ Element | Description | Wiki
 `wp-dropdown-item` | slottable dropdown item | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown-Item)
 `wp-toast` | toast item | none yet
 `wp-toaster` | toast container | none yet
+`wp-carousel` | carousel container | none yet
+`wp-carousel-item` | carousel "slide" | none yet
+`wp-editable-list | list container for a CMS style data list | none yet
+`wp-editable-list-item` | slottable child to editable-list | none yet
+
 ## Setting up Local Environment
 
 ```
