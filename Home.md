@@ -1,6 +1,6 @@
 # Webpuppy App Component Library
 
-## Current List `v0.0.29`
+## Current List `v0.0.30`
 Element | Description | Wiki
 --------|-------------|-----
 `wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
@@ -15,6 +15,8 @@ Element | Description | Wiki
 `wp-grid` | grid container | none yet
 `wp-flex` | flex container | [wiki](https://github.com/webpuppy/web-components/wiki/Flex-Container)
 `wp-portal` | iframe container | [wiki](https://github.com/webpuppy/web-components/wiki/Portal)
+`wp-modal` | modal component | none yet
+
 ## Setting up Local Environment
 
 ```
