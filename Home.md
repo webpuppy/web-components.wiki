@@ -20,10 +20,10 @@ Element | Description | Wiki
 `wp-dropdown-item` | slottable dropdown item | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown-Item)
 `wp-toast` | toast item | none yet
 `wp-toaster` | toast container | none yet
-`wp-carousel` | carousel container | none yet
-`wp-carousel-item` | carousel "slide" | none yet
-`wp-editable-list` | list container for a CMS style data list | none yet
-`wp-editable-list-item` | slottable child to editable-list | none yet
+`wp-carousel` | carousel container | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
+`wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel-Item)
+`wp-editable-list` | list container for a CMS style data list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List)
+`wp-editable-list-item` | slottable child to editable-list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List-Item)
 
 ## Setting up Local Environment
 
