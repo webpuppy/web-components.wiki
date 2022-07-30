@@ -17,3 +17,12 @@ Property | Description
 `nav_items` | HTMLElement[] containing the slotted children
 
 **This Element has Variadic Slotting**
+
+
+## `wp-sidebar-item`
+
+## Properties
+Attribute | Description
+----------|------------
+`href` | string for the url that the sidebar links to
+`text` | string for the text label of the link
