@@ -5,7 +5,6 @@ Attribute | Description
 ----------|------------
 `icon_url` | string of image url for left hand side icon
 `title` | string for the header nav title
-`fixed` | boolean controlling fixed position on DOM
 `prefix_href` | optional string to make the href of the logo corner of nav
 
 
