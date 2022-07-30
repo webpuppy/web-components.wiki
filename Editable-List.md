@@ -1,6 +1,6 @@
 # `wp-editable-list`
 
-placeholder
+**this component has variadic slotting**
 
 ## `wp-editable-list-item`
 
