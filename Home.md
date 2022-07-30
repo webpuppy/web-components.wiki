@@ -17,7 +17,7 @@ Element | Description | Wiki
 `wp-portal` | iframe container | [wiki](https://github.com/webpuppy/web-components/wiki/Portal)
 `wp-modal` | modal component | none yet
 `wp-dropdown` | dropdown component | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown)
-`wp-dropdown-item` | slottable dropdown item | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown-Item)
+`wp-dropdown-item` | slottable dropdown item | [wiki](https://github.com/webpuppy/web-components/wiki/Dropdown)
 `wp-toast` | toast item | none yet
 `wp-toaster` | toast container | none yet
 `wp-carousel` | carousel container | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
