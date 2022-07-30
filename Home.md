@@ -22,7 +22,7 @@ Element | Description | Wiki
 `wp-toaster` | toast container | none yet
 `wp-carousel` | carousel container | none yet
 `wp-carousel-item` | carousel "slide" | none yet
-`wp-editable-list | list container for a CMS style data list | none yet
+`wp-editable-list` | list container for a CMS style data list | none yet
 `wp-editable-list-item` | slottable child to editable-list | none yet
 
 ## Setting up Local Environment
