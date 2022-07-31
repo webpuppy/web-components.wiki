@@ -1,4 +1,4 @@
-# Webpuppy App Component Library
+# Webpuppy App Component Library <img src="https://avatars.githubusercontent.com/u/107771433?s=400&u=67c382983eaec777fda9f4d49f4d57f179243bc2&v=4" height="128" width="128" align="right">
 
 ## Current List `v0.0.33`
 Element | Description | Wiki
