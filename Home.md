@@ -5,6 +5,7 @@ Element | Description | Wiki
 --------|-------------|-----
 `wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
 `wp-img` | image container | [wiki](https://github.com/webpuppy/web-components/wiki/Image)
+`wp-layout` | layout / page container | [wiki](https://github.com/webpuppy/web-components/wiki/Layout)
 `wp-nav` | navbar at top of page | [wiki](https://github.com/webpuppy/web-components/wiki/Navbar)
 `wp-sidebar` | sidebar for page | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
 `wp-sidebar-item` | sidebar child item | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
