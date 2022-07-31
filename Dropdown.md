@@ -1,5 +1,7 @@
 # `wp-dropdown`
 
+A drop-in replacement for select elements
+
 Attribute | Description
 ----------|------------
 `default_value` | default value of the select
