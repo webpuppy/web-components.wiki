@@ -1,6 +1,6 @@
 # Webpuppy App Component Library
 
-## Current List `v0.0.31`
+## Current List `v0.0.33`
 Element | Description | Wiki
 --------|-------------|-----
 `wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
