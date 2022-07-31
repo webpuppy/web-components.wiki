@@ -1,6 +1,6 @@
 # `wp-dropdown`
 
-A drop-in replacement for select elements
+A drop-in replacement for select elements. This element has variadic slotting
 
 Attribute | Description
 ----------|------------
