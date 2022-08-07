@@ -1,6 +1,6 @@
 # Webpuppy App Component Library <img src="https://avatars.githubusercontent.com/u/107771433?s=400&u=67c382983eaec777fda9f4d49f4d57f179243bc2&v=4" height="128" width="128" align="right">
 
-## Public Version Available Later this month
+## Public NPM Version Available Later this month
 
 ## Current List `v0.0.44`
 Element | Description | Wiki
