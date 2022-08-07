@@ -25,7 +25,7 @@ Element | Description | Wiki
 `wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
 `wp-editable-list` | list container for a CMS style data list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List)
 `wp-editable-list-item` | slottable child to editable-list | [wiki](https://github.com/webpuppy/web-components/wiki/Editable-List)
-
+`wp-banner` | banner to display on screen to announce to user | none yet
 ## Setting up Local Environment
 
 ```
