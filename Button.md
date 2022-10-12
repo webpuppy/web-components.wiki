@@ -9,6 +9,6 @@ Attribute | Description
 `type` | type of button ()
 `focusring` | boolean to control if it has a border ring around it
 `sensitivity` | integer to control the effect of style changes based on hover / active states etc
-`use_icon` | use icon derived from type instead of text
+`useIcon` | use icon derived from type instead of text
 
 [source](https://github.com/webpuppy/web-components/blob/main/src/components/btn/defs.ts)
