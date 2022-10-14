@@ -6,7 +6,7 @@
 Element | Description | Wiki
 --------|-------------|-----
 `wp-banner` | banner to display on screen to announce to user | none yet
-`wp-btn` | button reset | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
+`wp-btn` | styled button | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
 `wp-card` | card component | [wiki](https://github.com/webpuppy/web-components/wiki/Card)
 `wp-carousel` | carousel container | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
 `wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
@@ -26,9 +26,6 @@ Element | Description | Wiki
 `wp-sidebar` | sidebar for page | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
 `wp-sidebar-item` | sidebar child item | [wiki](https://github.com/webpuppy/web-components/wiki/Sidebar)
 `wp-tag` | tag component | [wiki](https://github.com/webpuppy/web-components/wiki/Tag-Element)
-`wp-toast` | toast item | none yet
-`wp-toaster` | toast container | none yet
-
 
 
 ## Setting up Local Environment
