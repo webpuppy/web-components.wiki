@@ -9,9 +9,5 @@ yarn
 open another tab/window and run each of these in one window to start the dev server
 
 ```
-yarn gulp
-```
-
-```
-yarn serve
+yarn build && yarn dev
 ```
