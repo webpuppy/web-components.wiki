@@ -4,7 +4,8 @@
 
 Attribute | Description
 ---------|-----------
-`hov_underline` | boolean controlling whether or not to underline the text on hover
+`underline` | boolean controlling whether or not to underline the text on hover
 `target` | anchor target attribute
 `href` | the url of the link
-`text` | text content / label of the link
+
+this element has variadic slotting
