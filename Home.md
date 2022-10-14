@@ -5,7 +5,7 @@
 ## Current List `v0.0.44`
 Element | Description | Wiki
 --------|-------------|-----
-`wp-btn` | styled button | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
+`wp-button` | styled button | [wiki](https://github.com/webpuppy/web-components/wiki/Button)
 `wp-card` | card component | [wiki](https://github.com/webpuppy/web-components/wiki/Card)
 `wp-carousel` | carousel container | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
 `wp-carousel-item` | carousel "slide" | [wiki](https://github.com/webpuppy/web-components/wiki/Carousel)
